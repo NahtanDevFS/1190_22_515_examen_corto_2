@@ -1,0 +1,328 @@
+body {
+  margin: 0;
+  font-family: "Open Sans", sans-serif;
+  color: #fff;
+  overflow: hidden; /* Prevent scrollbar from background image */
+}
+
+.section {
+  width: 100vw;
+  height: 100vh;
+  background: url("https://umg.edu.gt/img/banners/2023/11/Campus_Central_vista_dron-xl.webp")
+    no-repeat center center/cover;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.navbar {
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  box-sizing: border-box;
+  position: absolute;
+  top: 25px;
+  z-index: 1000;
+  border-bottom: 2px solid rgba(255, 255, 255, 1);
+  margin-left: 20%;
+}
+
+.navbar .logo {
+  height: 120px; /* Adjust as needed */
+  width: auto;
+  position: absolute;
+  left: -115px;
+}
+
+.navbar-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 30px;
+}
+
+.navbar-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.1em;
+  transition: color 0.3s ease;
+}
+
+.navbar-links a:hover {
+  color: #f0f0f0;
+}
+
+.navbar-buttons {
+  display: flex;
+}
+
+/* Estilos existentes que mantendremos */
+.navbar-buttons .btn-text {
+  padding: 8px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 700;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.navbar-buttons .btn:hover {
+  color: #000;
+}
+
+.navbar-buttons .btn {
+  background-color: rgba(255, 255, 255, 0.2);
+  border: 1px solid #fff;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 700;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  display: inline-flex; /* Cambiamos a flex para mejor alineación */
+  align-items: center;
+  justify-content: center;
+}
+
+/* Contenedor para agrupar los botones MI UMG y Rojo */
+.navbar-buttons .btn-group {
+  display: inline-flex;
+  gap: 5px; /* Espacio entre los botones */
+  margin-left: 10px; /* Espacio del grupo con otros elementos */
+}
+
+/* Estilo para el botón MI UMG */
+.navbar-buttons .btn-mi-umg {
+  background: rgba(10, 57, 112, 255);
+  background-image: url("https://umg.edu.gt/img/miumg.svg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  width: 100px;
+  height: 40px;
+  border: none;
+  padding-left: 10px;
+  padding-right: 10px;
+  display: inline-block;
+  text-indent: -9999px;
+  overflow: hidden;
+}
+
+/* Estilo para el botón rojo */
+.navbar-buttons .btn-rojo {
+  background: rgba(161, 37, 43, 255);
+  width: 40px; /* Misma altura que el botón MI UMG pero cuadrado */
+  height: 40px;
+  border: none;
+  display: inline-flex;
+  align-items: flex-start;
+  justify-content: left;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.social-icons {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  font-size: 1.8em;
+  z-index: 999;
+}
+
+.social-icons a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.verse-of-day {
+  position: absolute;
+  top: 25%; /* Adjust as needed */
+  left: 20%; /* Adjust as needed */
+  transform: translateX(-50%);
+  text-align: left;
+  max-width: 400px;
+  line-height: 1.6;
+}
+
+.verse-of-day h2 {
+  font-size: 1.8em;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.verse-of-day p {
+  font-size: 1.1em;
+  margin-bottom: 15px;
+  color: #f0f0f0;
+}
+
+.verse-of-day span {
+  font-style: italic;
+  font-size: 0.9em;
+  color: #ddd;
+}
+
+.admissions-content {
+  position: absolute;
+  bottom: 100px; /* Adjust as needed */
+  right: 150px; /* Adjust as needed */
+  text-align: right;
+}
+
+.admissions-content h1 {
+  font-size: 5em;
+  margin: 0;
+  line-height: 1;
+}
+
+.admissions-content .year {
+  color: #00bfff; /* Bright blue color */
+  font-weight: 700;
+}
+
+.admissions-content .info-button {
+  background-color: #00bfff;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.1em;
+  display: inline-block;
+  margin-top: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.admissions-content .info-button:hover {
+  background-color: #009acd;
+}
+
+.slider-arrows {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.slider-arrows button {
+  background-color: rgba(255, 255, 255, 0.3);
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  font-size: 1.5em;
+  color: #fff;
+  transition: background-color 0.3s ease;
+}
+
+.slider-arrows button:hover {
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+/* Responsive adjustments (basic) */
+@media (max-width: 1200px) {
+  .navbar-links {
+    gap: 20px;
+  }
+  .admissions-content h1 {
+    font-size: 4em;
+  }
+  .admissions-content {
+    bottom: 80px;
+    right: 100px;
+  }
+}
+
+@media (max-width: 900px) {
+  .navbar {
+    flex-direction: column;
+    padding: 15px 20px;
+  }
+  .navbar-links {
+    margin-top: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .navbar-buttons {
+    margin-top: 15px;
+  }
+  .verse-of-day {
+    top: 20%;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    max-width: 90%;
+  }
+  .admissions-content {
+    bottom: 50px;
+    right: 50%;
+    transform: translateX(50%);
+    text-align: center;
+  }
+  .admissions-content h1 {
+    font-size: 3em;
+  }
+  .social-icons {
+    left: 10px;
+    font-size: 1.5em;
+  }
+  .slider-arrows {
+    right: 10px;
+    font-size: 1.2em;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar .logo {
+    height: 40px;
+  }
+  .navbar-links {
+    font-size: 0.9em;
+    gap: 10px;
+  }
+  .navbar-buttons .btn {
+    padding: 6px 10px;
+    font-size: 0.9em;
+  }
+  .verse-of-day h2 {
+    font-size: 1.5em;
+  }
+  .verse-of-day p {
+    font-size: 1em;
+  }
+  .admissions-content h1 {
+    font-size: 2.5em;
+  }
+  .admissions-content .info-button {
+    padding: 10px 20px;
+    font-size: 1em;
+  }
+  .social-icons {
+    left: 5px;
+    font-size: 1.2em;
+    gap: 15px;
+  }
+  .slider-arrows {
+    right: 5px;
+    width: 30px;
+    height: 30px;
+    font-size: 1em;
+  }
+}
